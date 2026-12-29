@@ -4,6 +4,7 @@ let Contextapi = (props) => {
     let Provider=ContextApi
     // let [tasks,dispatch]=useReducer(useReducer,intialvalue)
     let [state,setstate]=useState({fname:"",lname:"",age:0,gender:'',email:"",password:"",npassword:""})
+    console.log("hi")
     return (
     <div>
         <Provider value={{state,setstate}}>
